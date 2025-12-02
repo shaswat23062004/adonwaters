@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Customer Service & Partnership — Mineral Water</title>
+  <style>
+    :root{
+      --brand:#8c167e;
+      --brand-2:#6b0f5f;
+      --muted:#f6f4fb;
+      --text:#111;
+      --card-bg:#ffffff;
+      --radius:12px;
+      --glass: rgba(255,255,255,0.6);
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, Arial, sans-serif; margin:0; color:var(--text); background:linear-gradient(180deg,var(--muted),#fff);}
+    header{background:linear-gradient(135deg,var(--brand),var(--brand-2)); color:white; padding:48px 20px; border-bottom-left-radius:24px; border-bottom-right-radius:24px}
+    .container{max-width:1100px; margin:0 auto; padding:24px}
+    .hero{display:flex; gap:24px; align-items:center; justify-content:space-between; flex-wrap:wrap}
+    .hero h1{margin:0;font-size:clamp(1.6rem,3vw,2.6rem);line-height:1.05}
+    .hero p{opacity:0.95;margin-top:8px}
+    .cta{margin-top:16px}
+    .btn{background:rgba(255,255,255,0.12); color:white; border:1px solid rgba(255,255,255,0.18); padding:10px 16px; border-radius:10px; text-decoration:none; display:inline-block}
+
+    /* cards */
+    .grid{display:grid; grid-template-columns:repeat(2,1fr); gap:18px; margin-top:22px}
+    @media (max-width:800px){.grid{grid-template-columns:1fr}}
+    .card{background:var(--card-bg); border-radius:var(--radius); padding:18px; box-shadow:0 6px 20px rgba(12,12,20,0.06)}
+    .card h3{margin:0 0 8px 0; color:var(--brand)}
+    .contact-list{list-style:none;padding:0;margin:0}
+    .contact-list li{padding:6px 0;border-top:1px dashed #eee}
+    .contact-list li:first-child{border-top:0}
+
+    /* form */
+    form{display:grid; gap:12px}
+    input[type=text], input[type=email], textarea, select{width:100%; padding:10px;border-radius:8px;border:1px solid #e6e3ea}
+    textarea{min-height:100px; resize:vertical}
+    .flex{display:flex;gap:12px}
+    .small{flex:1}
+
+    footer{padding:28px 0; text-align:center; color:#555}
+
+    /* badges */
+    .badge{display:inline-block;padding:6px 10px;border-radius:999px;background:linear-gradient(90deg, rgba(140,22,126,0.12), rgba(107,15,95,0.12)); color:var(--brand); border:1px solid rgba(140,22,126,0.08); font-weight:600}
+
+    /* map placeholder */
+    .map{height:160px;border-radius:10px;background:linear-gradient(180deg,#f7f7fb,#fff); display:flex;align-items:center;justify-content:center;color:#9b9b9b;border:1px solid #eee}
+
+    /* top ribbon */
+    .ribbon{display:inline-block;background:rgba(255,255,255,0.08); padding:6px 10px;border-radius:999px;font-weight:600;border:1px solid rgba(255,255,255,0.06)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container hero">
+      <div style="width: 100%; margin-bottom: 20px;"><a href="index.html" style="color: white; text-decoration: none; font-weight: bold;">&larr; Back to Home</a></div>
+      <div style="flex:1;min-width:260px">
+        <span class="ribbon">Customer Service & Partnership</span>
+        <h1>Dedicated support for advertisement inquiries, orders & partnerships</h1>
+        <p>Fast, friendly service for ad campaigns, bulk orders and retail partnerships — built to support growth and scale.</p>
+        <div class="cta">
+          <a class="btn" href="#contact">Contact Customer Care</a>
+          <a class="btn" href="#bulk" style="margin-left:10px">Bulk & Advertisement Orders</a>
+        </div>
+      </div>
+      <div style="width:320px; min-width:220px">
+        <div style="background:rgba(255,255,255,0.12); padding:18px; border-radius:12px;">
+          <h3 style="margin-top:0">📞 Customer Care</h3>
+          <p style="margin:6px 0 12px 0">Dedicated service for advertisement inquiries and order booking.</p>
+          <div style="display:flex; gap:10px; align-items:center">
+            <div style="font-weight:700; font-size:1.2rem">+91 98765 43210</div>
+            <div style="opacity:0.9">(Mon–Sat: 9AM–6PM IST)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" style="margin-top:18px">
+    <div class="grid">
+      <section class="card">
+        <h3>🌐 Online Platform</h3>
+        <p>Use our website to place orders, check availability, and send partnership requests. Fast responses via our contact form and live chat.</p>
+        <ul class="contact-list">
+          <li>Email: <strong>partnerships@mineralwater.example</strong></li>
+          <li>Website: <strong>www.mineralwater.example</strong></li>
+          <li>Live chat: Available on-site (9AM–6PM IST)</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h3>🏪 Retail Outlets</h3>
+        <p>Find our products at selected retail stores. We support retail partnerships and merchandising programs to grow shelf presence.</p>
+        <div style="display:flex;gap:12px;margin-top:12px;align-items:center">
+          <div style="flex:1">
+            <div class="map">Map / Locations Placeholder</div>
+          </div>
+          <div style="width:120px">
+            <div class="badge">Retail Network</div>
+            <p style="margin:8px 0 0 0;font-size:0.93rem">Partner with us to stock our bottles — attractive margins & marketing support provided.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" id="bulk">
+        <h3>📦 Bulk Orders</h3>
+        <p>Accepting bulk and advertisement orders. Flexible packaging, private labeling and placement support for campaigns.</p>
+        <ul class="contact-list">
+          <li>Minimum order: <strong>Customized per requirement</strong></li>
+          <li>Lead time: <strong>Depends on quantity & artwork</strong></li>
+          <li>Offer: <strong>Ad slots & co-branded campaigns</strong></li>
+        </ul>
+        <div style="margin-top:12px">
+          <a class="btn" href="#contact">Request a Quote</a>
+        </div>
+      </section>
+
+      <section class="card" id="contact">
+        <h3>📬 Get in touch</h3>
+        <p>Fill the form and our partnerships team will reach out within one business day.</p>
+        <form action="#" onsubmit="alert('Form submitted — this is a demo. Replace with a backend endpoint.'); return false;">
+          <div class="flex">
+            <input class="small" type="text" placeholder="Your name" required>
+            <input class="small" type="email" placeholder="Email" required>
+          </div>
+          <input type="text" placeholder="Phone (optional)">
+          <select>
+            <option>General inquiry</option>
+            <option>Advertisement / Campaign</option>
+            <option>Bulk order</option>
+            <option>Retail partnership</option>
+          </select>
+          <textarea placeholder="Message / Requirements" required></textarea>
+          <div style="text-align:right"><button type="submit" class="btn">Send message</button></div>
+        </form>
+      </section>
+    </div>
+
+    <section style="margin-top:20px; text-align:center">
+      <p style="max-width:820px; margin:0 auto; color:#444"></section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <small>&copy; <span id="year"></span> Mineral Water Co. — Customer Service & Partnership</small>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
